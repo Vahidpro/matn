@@ -9,6 +9,8 @@ import { escapeCssString, generateSiteCss } from '@/core/css/generator';
 import { createSiteRule } from '@/core/storage/schema';
 import { genericProfile } from '@/profiles/generic';
 import { chatgptProfile } from '@/profiles/sites/chatgpt';
+import { claudeProfile } from '@/profiles/sites/claude';
+import { geminiProfile } from '@/profiles/sites/gemini';
 import { githubProfile } from '@/profiles/sites/github';
 import { gmailProfile } from '@/profiles/sites/gmail';
 import { googleKeepProfile } from '@/profiles/sites/google-keep';
@@ -141,7 +143,26 @@ describe('generateSiteCss', () => {
     expect(css).toContain('unicode-bidi: plaintext !important;');
   });
 
-  it('generates clean protected CSS for Notion, ChatGPT, Gmail, X, and GitHub profiles', () => {
+  it('generates clean protected CSS for AI chats (Gemini, ChatGPT, Claude) and popular web apps', () => {
+    const geminiCss = generateSiteCss({
+      config: createSiteRule('gemini.google.com', DEFAULT_FONT),
+      profile: geminiProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(geminiCss).toContain('message-content');
+    expect(geminiCss).toContain('.ql-editor');
+    expect(geminiCss).toContain(':not(.katex)');
+    expect(geminiCss).toContain(':not(.code-block)');
+
+    const claudeCss = generateSiteCss({
+      config: createSiteRule('claude.ai', DEFAULT_FONT),
+      profile: claudeProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(claudeCss).toContain('.font-claude-message');
+    expect(claudeCss).toContain('.ProseMirror');
+    expect(claudeCss).toContain(':not(.katex)');
+
     const notionCss = generateSiteCss({
       config: createSiteRule('notion.so', DEFAULT_FONT),
       profile: notionProfile,

@@ -4,9 +4,9 @@
 
 # Matn (متن)
 
-**Smart, fast, and open-source Chrome extension (Manifest V3) for crisp Persian & custom web typography.**
+**Smart, fast, and open-source Chrome extension (Manifest V3) for crisp Persian & custom web typography on almost any website.**
 
-Apply your favorite fonts cleanly on selected websites with smart `unicode-range`, CSP-resilient custom uploads, specialized site profiles, and instant live switching — without breaking icons, code blocks, or dynamic modals.
+Works across **any website** you enable — with specialized out-of-the-box profiles for AI chats (**Gemini**, **ChatGPT**, **Claude**), notes (**Google Keep**, **Notion**), email (**Gmail**), social (**X/Twitter**), and dev (**GitHub**) — without breaking icons, code blocks, math formulas, or dynamic modals.
 
 [![Latest Release](https://img.shields.io/github/v/release/Vahidpro/matn?style=flat-square&color=10b981&label=Release)](https://github.com/Vahidpro/matn/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Vahidpro/matn/total?style=flat-square&color=0ea5e9&label=Downloads)](https://github.com/Vahidpro/matn/releases)
@@ -52,16 +52,19 @@ Default system fallbacks in modern web apps — especially SPAs like **Google Ke
 
 ## Built-in Specialized Site Profiles
 
-Matn ships with tailored profiles for these popular sites (and supports **any** other website via the generic smart profile):
+Matn works on **almost any website** with its upgraded universal profile (protecting icons, code blocks, and math formulas), plus **8 tailored profiles** for popular SPAs and AI chats:
 
 | Site | Domains | Highlights |
 | --- | --- | --- |
+| **Google Gemini** | `gemini.google.com` | AI responses, prompts, rich composer; protects code blocks, KaTeX math & Google icons |
+| **ChatGPT** | `chatgpt.com`, `chat.openai.com` | Messages, markdown prose, prompt composer; protects code blocks & KaTeX |
+| **Claude** | `claude.ai` | Conversations, artifacts prose, ProseMirror composer; protects code blocks & math |
 | **Google Keep** | `keep.google.com` | Cards, checklists, opened note modals, Closure class override, Material icon protection |
 | **Notion** | `notion.so`, `*.notion.site` | Pages, block editors, callouts, databases; protects code blocks & KaTeX |
-| **ChatGPT** | `chatgpt.com`, `chat.openai.com` | Messages, markdown prose, prompt composer; protects code blocks & KaTeX |
 | **Gmail** | `mail.google.com` | Threads, subjects, bodies, compose modal; protects Google Material Icons |
 | **X (Twitter)** | `x.com`, `twitter.com` | Posts, replies, quotes, DMs, composer; protects SVG icons |
 | **GitHub** | `github.com` | README markdown, issues, PRs, comments; strictly protects diffs, code viewers & Octicons |
+| **Any Other Site** | `*` (opt-in) | One-click universal smart profile with `body *` specificity, Auto-RTL & icon/code/math safety |
 
 ## Installation
 

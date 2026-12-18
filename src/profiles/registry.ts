@@ -1,5 +1,7 @@
 import { genericProfile } from '@/profiles/generic';
 import { chatgptProfile } from '@/profiles/sites/chatgpt';
+import { claudeProfile } from '@/profiles/sites/claude';
+import { geminiProfile } from '@/profiles/sites/gemini';
 import { githubProfile } from '@/profiles/sites/github';
 import { gmailProfile } from '@/profiles/sites/gmail';
 import { googleKeepProfile } from '@/profiles/sites/google-keep';
@@ -8,9 +10,11 @@ import { xProfile } from '@/profiles/sites/x';
 import type { SiteProfile } from '@/profiles/types';
 
 export const BUILT_IN_PROFILES: readonly SiteProfile[] = [
+  geminiProfile,
+  chatgptProfile,
+  claudeProfile,
   googleKeepProfile,
   notionProfile,
-  chatgptProfile,
   gmailProfile,
   xProfile,
   githubProfile,

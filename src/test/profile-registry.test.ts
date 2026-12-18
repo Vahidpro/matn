@@ -15,10 +15,12 @@ describe('resolveSiteProfile', () => {
   });
 
   it('resolves all built-in specialized profiles', () => {
-    expect(resolveSiteProfile('notion.so').id).toBe('notion');
-    expect(resolveSiteProfile('myteam.notion.site').id).toBe('notion');
+    expect(resolveSiteProfile('gemini.google.com').id).toBe('gemini');
     expect(resolveSiteProfile('chatgpt.com').id).toBe('chatgpt');
     expect(resolveSiteProfile('chat.openai.com').id).toBe('chatgpt');
+    expect(resolveSiteProfile('claude.ai').id).toBe('claude');
+    expect(resolveSiteProfile('notion.so').id).toBe('notion');
+    expect(resolveSiteProfile('myteam.notion.site').id).toBe('notion');
     expect(resolveSiteProfile('mail.google.com').id).toBe('gmail');
     expect(resolveSiteProfile('x.com').id).toBe('x');
     expect(resolveSiteProfile('twitter.com').id).toBe('x');
