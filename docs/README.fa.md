@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-<img src="../public/icons/icon.svg" alt="لوگوی متن" width="88" height="88" />
+<img src="./assets/social-preview.png" alt="متن — فونت هوشمند فارسی و وب برای کروم" width="100%" />
 
 # متن (Matn)
 
@@ -8,7 +8,7 @@
 
 با حالت هوشمند `unicode-range`، آپلود فونت مقاوم در برابر CSP، پروفایل‌های تخصصی سایت‌ها و سوییچ آنی بدون رفرش — بدون خراب شدن آیکون‌ها، بلاک‌های کد و مودال‌های داینامیک.
 
-**[English README](../README.md)** · **[معماری سیستم](./ARCHITECTURE.md)** · **[افزودن پروفایل سایت جدید](./ADDING_SITE_PROFILE.md)** · **[مشارکت در پروژه](../CONTRIBUTING.md)**
+**[English README](../README.md)** · **[معماری سیستم](./ARCHITECTURE.md)** · **[افزودن پروفایل سایت جدید](./ADDING_SITE_PROFILE.md)** · **[حریم خصوصی](../PRIVACY.md)** · **[مشارکت در پروژه](../CONTRIBUTING.md)**
 
 </div>
 

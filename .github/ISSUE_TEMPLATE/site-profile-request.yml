@@ -1,0 +1,34 @@
+name: Request a Site Profile
+description: Suggest a website that needs a specialized Matn font profile
+title: "[Profile]: "
+labels: ["enhancement", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping expand **Matn**! Fill in the details below so we or a contributor can build a clean profile for this website.
+  - type: input
+    id: website
+    attributes:
+      label: Website domain
+      placeholder: e.g. notion.so, chatgpt.com, mail.google.com
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What looks wrong with the generic profile?
+      description: Mention modals, editors, broken icons, code blocks, or RTL alignment issues.
+      placeholder: Opening a comment editor resets the font to Arial...
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: Font mode tested
+      placeholder: Smart (Persian Only) / Full Page
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag and drop before/after screenshots if available.

@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a bug or rendering issue in Matn
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Website URL / Domain
+      placeholder: e.g. keep.google.com
+    validations:
+      required: true
+  - type: dropdown
+    id: font_source
+    attributes:
+      label: Font source
+      options:
+        - Bundled (Vazirmatn / Estedad)
+        - System Font
+        - Custom Uploaded (.woff2 / .ttf / .otf)
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Font mode
+      options:
+        - Smart (Persian Only)
+        - Full Page
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: What happened vs. what you expected?
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & Matn version
+      placeholder: Chrome 131 / Matn v0.1.0

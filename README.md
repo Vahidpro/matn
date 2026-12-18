@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./public/icons/icon.svg" alt="Matn Logo" width="88" height="88" />
+<img src="./docs/assets/social-preview.png" alt="Matn — Smart Persian & Web Fonts for Chrome" width="100%" />
 
 # Matn (متن)
 
@@ -15,7 +15,7 @@ Apply your favorite fonts cleanly on selected websites with smart `unicode-range
 [![CI](https://img.shields.io/github/actions/workflow/status/Vahidpro/matn/ci.yml?style=flat-square&label=CI)](https://github.com/Vahidpro/matn/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](./LICENSE)
 
-**[مستندات فارسی (Persian Guide)](./docs/README.fa.md)** · **[Architecture](./docs/ARCHITECTURE.md)** · **[Add a Site Profile](./docs/ADDING_SITE_PROFILE.md)** · **[Contributing](./CONTRIBUTING.md)**
+**[مستندات فارسی (Persian Guide)](./docs/README.fa.md)** · **[Architecture](./docs/ARCHITECTURE.md)** · **[Add a Site Profile](./docs/ADDING_SITE_PROFILE.md)** · **[Privacy](./PRIVACY.md)** · **[Contributing](./CONTRIBUTING.md)**
 
 </div>
 
