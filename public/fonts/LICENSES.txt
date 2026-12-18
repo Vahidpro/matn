@@ -1,0 +1,12 @@
+Matn Bundled Fonts — Open Font License Notices
+=============================================
+
+1. Vazirmatn Variable Font
+   - Copyright: Saber Rastikerdar and Vazirmatn Project Authors
+   - Source: @fontsource-variable/vazirmatn (https://github.com/rastikerdar/vazirmatn)
+   - License: SIL Open Font License 1.1 (https://openfontlicense.org)
+
+2. Estedad Variable Font
+   - Copyright: Amin Abedi and Estedad Project Authors
+   - Source: @fontsource-variable/estedad (https://github.com/aminabedi68/Estedad)
+   - License: SIL Open Font License 1.1 (https://openfontlicense.org)
