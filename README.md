@@ -50,6 +50,19 @@ Default system fallbacks in modern web apps — especially SPAs like **Google Ke
 
 ---
 
+## Built-in Specialized Site Profiles
+
+Matn ships with tailored profiles for these popular sites (and supports **any** other website via the generic smart profile):
+
+| Site | Domains | Highlights |
+| --- | --- | --- |
+| **Google Keep** | `keep.google.com` | Cards, checklists, opened note modals, Closure class override, Material icon protection |
+| **Notion** | `notion.so`, `*.notion.site` | Pages, block editors, callouts, databases; protects code blocks & KaTeX |
+| **ChatGPT** | `chatgpt.com`, `chat.openai.com` | Messages, markdown prose, prompt composer; protects code blocks & KaTeX |
+| **Gmail** | `mail.google.com` | Threads, subjects, bodies, compose modal; protects Google Material Icons |
+| **X (Twitter)** | `x.com`, `twitter.com` | Posts, replies, quotes, DMs, composer; protects SVG icons |
+| **GitHub** | `github.com` | README markdown, issues, PRs, comments; strictly protects diffs, code viewers & Octicons |
+
 ## Installation
 
 ### Option 1: Download Prebuilt ZIP (Recommended — No Node.js Required)

@@ -1,6 +1,6 @@
 {
   "name": "matn-extension",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Matn (متن) — Clean, modular Chrome extension to apply custom Persian & web fonts on selected websites with smart unicode-range, instant switching, and site profiles.",

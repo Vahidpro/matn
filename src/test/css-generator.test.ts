@@ -8,7 +8,12 @@ import {
 import { escapeCssString, generateSiteCss } from '@/core/css/generator';
 import { createSiteRule } from '@/core/storage/schema';
 import { genericProfile } from '@/profiles/generic';
+import { chatgptProfile } from '@/profiles/sites/chatgpt';
+import { githubProfile } from '@/profiles/sites/github';
+import { gmailProfile } from '@/profiles/sites/gmail';
 import { googleKeepProfile } from '@/profiles/sites/google-keep';
+import { notionProfile } from '@/profiles/sites/notion';
+import { xProfile } from '@/profiles/sites/x';
 
 const mockAssetUrl = (path: string) => `chrome-extension://test-id/${path}`;
 
@@ -134,5 +139,51 @@ describe('generateSiteCss', () => {
     expect(css).toContain('line-height: 1.75 !important;');
     expect(css).toContain('font-weight: 500 !important;');
     expect(css).toContain('unicode-bidi: plaintext !important;');
+  });
+
+  it('generates clean protected CSS for Notion, ChatGPT, Gmail, X, and GitHub profiles', () => {
+    const notionCss = generateSiteCss({
+      config: createSiteRule('notion.so', DEFAULT_FONT),
+      profile: notionProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(notionCss).toContain('.notion-page-content');
+    expect(notionCss).toContain(':not(.notion-code-block)');
+    expect(notionCss).toContain(':not(.katex)');
+
+    const chatgptCss = generateSiteCss({
+      config: createSiteRule('chatgpt.com', DEFAULT_FONT),
+      profile: chatgptProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(chatgptCss).toContain('#prompt-textarea');
+    expect(chatgptCss).toContain(':not(.katex)');
+    expect(chatgptCss).toContain(':not(pre)');
+
+    const gmailCss = generateSiteCss({
+      config: createSiteRule('mail.google.com', DEFAULT_FONT),
+      profile: gmailProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(gmailCss).toContain('.a3s');
+    expect(gmailCss).toContain('.Am.Al.editable');
+
+    const xCss = generateSiteCss({
+      config: createSiteRule('x.com', DEFAULT_FONT),
+      profile: xProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(xCss).toContain('[data-testid="tweetText"]');
+    expect(xCss).toContain('[data-testid="dmComposerTextInput"]');
+
+    const githubCss = generateSiteCss({
+      config: createSiteRule('github.com', DEFAULT_FONT),
+      profile: githubProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    expect(githubCss).toContain('.markdown-body');
+    expect(githubCss).toContain(':not(.blob-code)');
+    expect(githubCss).toContain(':not(.octicon)');
+    expect(githubCss).toContain(':not(.highlight)');
   });
 });

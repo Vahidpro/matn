@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Matn — Smart Web Font & Persian Readability",
   "short_name": "Matn",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Apply custom Persian & web fonts cleanly on selected websites with smart unicode-range, instant switching, and site profiles.",
   "icons": {
     "16": "icons/icon-16.png",

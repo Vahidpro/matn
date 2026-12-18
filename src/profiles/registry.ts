@@ -1,8 +1,20 @@
 import { genericProfile } from '@/profiles/generic';
+import { chatgptProfile } from '@/profiles/sites/chatgpt';
+import { githubProfile } from '@/profiles/sites/github';
+import { gmailProfile } from '@/profiles/sites/gmail';
 import { googleKeepProfile } from '@/profiles/sites/google-keep';
+import { notionProfile } from '@/profiles/sites/notion';
+import { xProfile } from '@/profiles/sites/x';
 import type { SiteProfile } from '@/profiles/types';
 
-export const BUILT_IN_PROFILES: readonly SiteProfile[] = [googleKeepProfile];
+export const BUILT_IN_PROFILES: readonly SiteProfile[] = [
+  googleKeepProfile,
+  notionProfile,
+  chatgptProfile,
+  gmailProfile,
+  xProfile,
+  githubProfile,
+];
 
 export function getBuiltInProfiles(): readonly SiteProfile[] {
   return BUILT_IN_PROFILES;

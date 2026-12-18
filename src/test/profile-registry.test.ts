@@ -14,8 +14,19 @@ describe('resolveSiteProfile', () => {
     expect(profile.id).toBe('google-keep');
   });
 
+  it('resolves all built-in specialized profiles', () => {
+    expect(resolveSiteProfile('notion.so').id).toBe('notion');
+    expect(resolveSiteProfile('myteam.notion.site').id).toBe('notion');
+    expect(resolveSiteProfile('chatgpt.com').id).toBe('chatgpt');
+    expect(resolveSiteProfile('chat.openai.com').id).toBe('chatgpt');
+    expect(resolveSiteProfile('mail.google.com').id).toBe('gmail');
+    expect(resolveSiteProfile('x.com').id).toBe('x');
+    expect(resolveSiteProfile('twitter.com').id).toBe('x');
+    expect(resolveSiteProfile('github.com').id).toBe('github');
+  });
+
   it('falls back to generic profile for unknown domains', () => {
-    const profile = resolveSiteProfile('github.com');
+    const profile = resolveSiteProfile('example.org');
     expect(profile.id).toBe('generic');
     expect(isSpecializedProfile(profile)).toBe(false);
   });
