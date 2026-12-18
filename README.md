@@ -8,9 +8,11 @@
 
 Apply your favorite fonts cleanly on selected websites with smart `unicode-range`, CSP-resilient custom uploads, specialized site profiles, and instant live switching — without breaking icons, code blocks, or dynamic modals.
 
+[![Latest Release](https://img.shields.io/github/v/release/Vahidpro/matn?style=flat-square&color=10b981&label=Release)](https://github.com/Vahidpro/matn/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Vahidpro/matn/total?style=flat-square&color=0ea5e9&label=Downloads)](https://github.com/Vahidpro/matn/releases)
+[![Stars](https://img.shields.io/github/stars/Vahidpro/matn?style=flat-square&color=f59e0b)](https://github.com/Vahidpro/matn/stargazers)
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-10b981?style=flat-square&logo=googlechrome&logoColor=white)](#installation)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?style=flat-square&logo=typescript&logoColor=white)](#tech-stack)
-[![Vitest](https://img.shields.io/badge/Tests-Vitest%2020%2F20-6e9f18?style=flat-square&logo=vitest&logoColor=white)](#development--testing)
+[![CI](https://img.shields.io/github/actions/workflow/status/Vahidpro/matn/ci.yml?style=flat-square&label=CI)](https://github.com/Vahidpro/matn/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](./LICENSE)
 
 **[مستندات فارسی (Persian Guide)](./docs/README.fa.md)** · **[Architecture](./docs/ARCHITECTURE.md)** · **[Add a Site Profile](./docs/ADDING_SITE_PROFILE.md)** · **[Contributing](./CONTRIBUTING.md)**
@@ -50,7 +52,16 @@ Default system fallbacks in modern web apps — especially SPAs like **Google Ke
 
 ## Installation
 
-### Option 1: Build & Load Unpacked (Chrome / Edge / Brave)
+### Option 1: Download Prebuilt ZIP (Recommended — No Node.js Required)
+
+1. Go to the **[Latest Release](https://github.com/Vahidpro/matn/releases/latest)** and download **`matn-v*.zip`**.
+2. Extract the ZIP into a permanent folder (e.g. `Documents/matn-extension`).
+3. Open `chrome://extensions` (also works on **Edge**, **Brave**, and **Arc**).
+4. Enable **Developer mode** (top-right toggle).
+5. Click **Load unpacked** and select the extracted folder (the one containing `manifest.json`).
+6. Pin **Matn** to your toolbar for instant access.
+
+### Option 2: Build from Source
 
 #### Prerequisites
 

@@ -45,12 +45,22 @@
 
 ## نصب و راه‌اندازی
 
-### پیش‌نیازها
+### روش ۱: دانلود مستقیم فایل آماده (پیشنهادی — بدون نیاز به Node.js)
+
+1. به صفحه **[آخرین نسخه (Latest Release)](https://github.com/Vahidpro/matn/releases/latest)** بروید و فایل **`matn-v*.zip`** را دانلود کنید.
+2. فایل را در یک پوشه دائمی Extract کنید.
+3. در مرورگر (Chrome / Edge / Brave) آدرس `chrome://extensions` را باز کنید.
+4. گزینه **Developer mode** را روشن کنید.
+5. روی **Load unpacked** کلیک کرده و پوشه‌ای که فایل `manifest.json` داخل آن قرار دارد را انتخاب کنید.
+
+### روش ۲: بیلد از سورس‌کد
+
+#### پیش‌نیازها
 
 - **Node.js 20+**
 - **pnpm 9+**
 
-### بیلد و بررسی
+#### بیلد و بررسی
 
 ```bash
 git clone https://github.com/Vahidpro/matn.git

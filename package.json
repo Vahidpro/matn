@@ -5,6 +5,30 @@
   "type": "module",
   "description": "Matn (متن) — Clean, modular Chrome extension to apply custom Persian & web fonts on selected websites with smart unicode-range, instant switching, and site profiles.",
   "license": "MIT",
+  "homepage": "https://github.com/Vahidpro/matn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vahidpro/matn.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vahidpro/matn/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "persian",
+    "farsi",
+    "persian-font",
+    "vazirmatn",
+    "estedad",
+    "google-keep",
+    "rtl",
+    "typography",
+    "web-fonts",
+    "font-changer",
+    "unicode-range",
+    "readability"
+  ],
   "scripts": {
     "prepare:assets": "node scripts/prepare-assets.mjs",
     "dev": "vite build --watch",
