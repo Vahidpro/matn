@@ -207,4 +207,64 @@ describe('generateSiteCss', () => {
     expect(githubCss).toContain(':not(.octicon)');
     expect(githubCss).toContain(':not(.highlight)');
   });
+
+  it('protects Gemini Angular Material and Google Symbols icons even without blanket body * or protectCodeAndIcons', () => {
+    const geminiWithProtection = generateSiteCss({
+      config: createSiteRule('gemini.google.com', DEFAULT_FONT, {
+        typography: {
+          ...DEFAULT_TYPOGRAPHY,
+          protectCodeAndIcons: true,
+        },
+      }),
+      profile: geminiProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+    const geminiWithoutProtection = generateSiteCss({
+      config: createSiteRule('gemini.google.com', DEFAULT_FONT, {
+        typography: {
+          ...DEFAULT_TYPOGRAPHY,
+          protectCodeAndIcons: false,
+        },
+      }),
+      profile: geminiProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+
+    const expectedExclusions = [
+      ':not(mat-icon)',
+      ':not(.mat-icon)',
+      ':not(.mat-ligature-font)',
+      ':not([fonticon])',
+      ':not([class*="google-symbols"])',
+      ':not([class*="gds-icon"])',
+      ':not(font-icon)',
+      ':not(.symbol)',
+    ];
+
+    for (const css of [geminiWithProtection, geminiWithoutProtection]) {
+      expect(css).not.toMatch(/^body \*:/m);
+      for (const exclusion of expectedExclusions) {
+        expect(css).toContain(exclusion);
+      }
+    }
+  });
+
+  it('excludes Angular Material and Google Symbols icons globally when protectCodeAndIcons is true', () => {
+    const genericCss = generateSiteCss({
+      config: createSiteRule('example.com', DEFAULT_FONT, {
+        typography: {
+          ...DEFAULT_TYPOGRAPHY,
+          protectCodeAndIcons: true,
+        },
+      }),
+      profile: genericProfile,
+      getAssetUrl: mockAssetUrl,
+    });
+
+    expect(genericCss).toContain(':not(mat-icon)');
+    expect(genericCss).toContain(':not(.mat-ligature-font)');
+    expect(genericCss).toContain(':not([fonticon])');
+    expect(genericCss).toContain(':not([class*="google-symbols"])');
+    expect(genericCss).toContain(':not([class*="gds-icon"])');
+  });
 });
